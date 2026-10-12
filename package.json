@@ -1,7 +1,7 @@
 {
-  "name": "react-cat-invasion",
-  "version": "1.0.0",
-  "description": "A React component that renders cats all over the screen",
+  "name": "oiia",
+  "version": "1.0.1",
+  "description": "A React component that renders animated cats with sound all over the screen",
   "main": "dist/index.js",
   "module": "dist/index.esm.js",
   "files": [
@@ -18,10 +18,21 @@
     "component",
     "cats",
     "vite",
-    "animation"
+    "animation",
+    "oiia",
+    "cat-invasion",
+    "easter-egg"
   ],
-  "author": "",
+  "author": "Walter Lim",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/waltzaround/oiiajs"
+  },
+  "homepage": "https://github.com/waltzaround/oiiajs#readme",
+  "bugs": {
+    "url": "https://github.com/waltzaround/oiiajs/issues"
+  },
   "peerDependencies": {
     "react": ">=16.8.0",
     "react-dom": ">=16.8.0"
